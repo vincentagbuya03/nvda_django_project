@@ -1,0 +1,28 @@
+{% extends 'students/base.html' %}
+
+{% block title %}Delete Student — Student Management System{% endblock %}
+
+{% block content %}
+<div class="card form-card">
+    <div class="form-header">
+        <h1>Delete Student</h1>
+        <p>This action cannot be undone.</p>
+    </div>
+
+    <p style="font-size: 0.9375rem; color: var(--text-primary); margin-bottom: 8px;">
+        Are you sure you want to delete <strong>{{ student.name }}</strong>
+        <span style="color: var(--text-secondary);">({{ student.student_id }})</span>?
+    </p>
+    <p style="font-size: 0.875rem; color: var(--text-secondary);">
+        Course: {{ student.course }} &bull; Year {{ student.year_level }} &bull; {{ student.email }}
+    </p>
+
+    <form method="post">
+        {% csrf_token %}
+        <div class="form-actions">
+            <a href="{% url 'students_list' %}" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        </div>
+    </form>
+</div>
+{% endblock %}
