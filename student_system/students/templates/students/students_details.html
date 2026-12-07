@@ -335,7 +335,8 @@
 <!-- Toolbar / Search -->
 <div class="toolbar">
     <div class="search-wrapper">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
@@ -365,7 +366,8 @@
         <div class="card-body">
             <div class="detail-row">
                 <span class="detail-label">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
                         <path d="M6 6h10"></path>
                         <path d="M6 10h10"></path>
@@ -379,7 +381,8 @@
 
             <div class="detail-row">
                 <span class="detail-label">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
                     </svg>
                     Year Level
@@ -391,14 +394,16 @@
 
             <div class="detail-row">
                 <span class="detail-label">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <rect width="20" height="16" x="2" y="4" rx="2"></rect>
                         <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                     </svg>
                     Email
                 </span>
                 <span class="detail-value">
-                    <a href="mailto:{{ student.email }}" class="email-link" title="{{ student.email }}">{{ student.email }}</a>
+                    <a href="mailto:{{ student.email }}" class="email-link" title="{{ student.email }}">{{ student.email
+                        }}</a>
                 </span>
             </div>
         </div>
@@ -411,7 +416,8 @@
     {% empty %}
     <div class="empty-state">
         <div class="empty-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
                 <circle cx="9" cy="7" r="4"></circle>
                 <line x1="17" y1="8" x2="23" y2="14"></line>
@@ -421,7 +427,7 @@
         <h3>No students found</h3>
         <p>There are currently no student records in the database.</p>
         <div style="margin-top: 16px;">
-            <a href="{% url 'student_create' %}" class="btn btn-primary">+ Add Student</a>
+            <a href="{% url 'student_create' %}" class="btn btn-primary">+ Mag Dagdag ng estudyante</a>
         </div>
     </div>
     {% endfor %}
@@ -429,7 +435,8 @@
     <!-- Dynamic Search No Results State -->
     <div class="empty-state" id="noResults">
         <div class="empty-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
