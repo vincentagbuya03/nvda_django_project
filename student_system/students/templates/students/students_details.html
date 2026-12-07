@@ -327,7 +327,7 @@
             <span class="dot"></span>
             <span>{{ students|length }} Student{{ students|length|pluralize }}</span>
         </div>
-        <a href="{% url 'student_create' %}" class="btn btn-primary">+ Add Student</a>
+        <a href="{% url 'student_create' %}" class="btn btn-primary">+ Mag dagdag ng estudyante</a>
     </div>
 </header>
 
@@ -427,7 +427,7 @@
         <h3>No students found</h3>
         <p>There are currently no student records in the database.</p>
         <div style="margin-top: 16px;">
-            <a href="{% url 'student_create' %}" class="btn btn-primary">+ Mag Dagdag ng estudyante</a>
+            <a href="{% url 'student_create' %}" class="btn btn-primary">+ Add Student</a>
         </div>
     </div>
     {% endfor %}
